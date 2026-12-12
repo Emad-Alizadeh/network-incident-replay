@@ -1,0 +1,56 @@
+{
+  "baseline": {
+    "duration_ms": 120.0,
+    "slow_dns_threshold_ms": 100.0,
+    "dns_median_ms": 24.0,
+    "dns_p95_ms": 24.0,
+    "counts": {
+      "connection_boundaries": 3,
+      "dns_queries": 1,
+      "dns_queries_still_unmatched": 0,
+      "matched_dns_responses": 1,
+      "observed_tcp_payload_directions": 1,
+      "packets": 9,
+      "tcp_payload_segments": 1
+    },
+    "timeline": [
+      {
+        "kind": "dns_response",
+        "start_ms": 0.0,
+        "end_ms": 24.0,
+        "value_ms": 24.0
+      }
+    ]
+  },
+  "incident": {
+    "duration_ms": 570.0,
+    "slow_dns_threshold_ms": 100.0,
+    "dns_median_ms": 230.0,
+    "dns_p95_ms": 230.0,
+    "counts": {
+      "connection_boundaries": 3,
+      "dns_queries": 1,
+      "dns_queries_still_unmatched": 0,
+      "matched_dns_responses": 1,
+      "observed_tcp_payload_directions": 1,
+      "packets": 10,
+      "possible_tcp_retransmissions": 1,
+      "slow_dns_responses": 1,
+      "tcp_payload_segments": 2
+    },
+    "timeline": [
+      {
+        "kind": "dns_slow",
+        "start_ms": 0.0,
+        "end_ms": 230.0,
+        "value_ms": 230.0
+      },
+      {
+        "kind": "tcp_repeat",
+        "start_ms": 530.0,
+        "end_ms": null,
+        "value_ms": null
+      }
+    ]
+  }
+}
